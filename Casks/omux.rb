@@ -1,6 +1,6 @@
 cask "omux" do
-  version "0.13.2"
-  sha256 "b6de8f9e0a87d08ed272f79a523c864615efcd4800de57db88b201a8f32d9ee6"
+  version "0.13.3"
+  sha256 "1362c6a0f4bebf72508a7bb34d6a2cecc7fab4a226d6404fc97b9aec459ff2ce"
 
   url "https://github.com/onurozcan/omux/releases/download/v#{version}/omux-#{version}.dmg"
   name "omux"
